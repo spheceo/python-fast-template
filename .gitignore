@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+.envs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+.env.*
+
+# Distribution / build
+build/
+dist/
+*.egg-info/
+
+# Lock files
+uv.lock
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
