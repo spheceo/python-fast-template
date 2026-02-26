@@ -2,6 +2,8 @@
 
 This repository provides a minimal Python API template built with FastAPI and Uvicorn.
 
+It uses the [Just](https://github.com/casey/just) task runner for local development, but this can be replaced with alternatives.
+
 ## Getting Started
 
 First, install dependencies:
